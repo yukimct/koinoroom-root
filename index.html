@@ -5,21 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-         max-width: 72rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.7;
+         max-width: 110rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.7;
          color: #4A352B; background: #F6EEE0; word-break: keep-all; }
   a { color: #5F9B45; }
   .lang { float: right; margin-top: 0.4rem; }
-  .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.5rem; }
-  @media (max-width: 720px) { .games { grid-template-columns: minmax(0, 1fr); } }
-  .game { min-width: 0; padding: 1.25rem; border-radius: 20px; background: #FFF9F0; }
-  .head { display: flex; align-items: center; gap: 1rem; }
+  /* 넓은 화면은 다섯 칸, 좁아지면 셋, 둘, 하나로 줄인다. 앱이 늘면 다음 줄로 넘어간다. */
+  .games { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+  @media (max-width: 1280px) { .games { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 900px) { .games { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .games { grid-template-columns: minmax(0, 1fr); } }
+  .game { min-width: 0; padding: 1rem; border-radius: 20px; background: #FFF9F0; }
+  .head { display: flex; align-items: center; gap: 0.75rem; }
   .head > div { min-width: 0; }
-  .head img { width: 72px; height: 72px; border-radius: 22%; flex: none;
+  .head img { width: 56px; height: 56px; border-radius: 22%; flex: none;
               box-shadow: 0 1px 4px rgba(74, 53, 43, 0.2); }
-  .head h2 { margin: 0; font-size: 1.25rem; }
-  .head p { margin: 0; }
+  .head h2 { margin: 0; font-size: 1.1rem; }
+  .head p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
   .shot { display: block; width: 100%; height: auto; margin-top: 1rem; border-radius: 14px; }
-  .game ul { margin: 1rem 0 0; padding-left: 1.25rem; }
+  .game ul { margin: 1rem 0 0; padding-left: 1.25rem; font-size: 0.95rem; }
   .contact { margin-top: 2.5rem; }
 </style>
 <a class="lang" href="en/">English</a>
@@ -29,7 +32,7 @@
 <div class="games">
 <section class="game">
   <div class="head">
-    <img src="img/dogpuzzle-icon.png" alt="DogPuzzle 앱 아이콘" width="72" height="72">
+    <img src="img/dogpuzzle-icon.png" alt="DogPuzzle 앱 아이콘" width="56" height="56">
     <div>
       <h2>DogPuzzle</h2>
       <p>구역마다 댕댕이 한 마리를 앉히는 아늑한 논리 퍼즐입니다.</p>
@@ -46,7 +49,7 @@
 
 <section class="game">
   <div class="head">
-    <img src="img/ringlash-icon.png" alt="Ringlash 앱 아이콘" width="72" height="72">
+    <img src="img/ringlash-icon.png" alt="Ringlash 앱 아이콘" width="56" height="56">
     <div>
       <h2>Ringlash</h2>
       <p>고리 안에서 공이 튕기며 벽을 깨는 방치형 게임입니다.</p>
@@ -63,7 +66,7 @@
 
 <section class="game">
   <div class="head">
-    <img src="img/stampede-icon.png" alt="Neon Stampede 앱 아이콘" width="72" height="72">
+    <img src="img/stampede-icon.png" alt="Neon Stampede 앱 아이콘" width="56" height="56">
     <div>
       <h2>Neon Stampede</h2>
       <p>승객을 체크인부터 탑승까지 보내 비행기를 채우는 공항 방치형 게임입니다.</p>
@@ -80,7 +83,7 @@
 
 <section class="game">
   <div class="head">
-    <img src="img/unerased-icon.png" alt="Unerased 앱 아이콘" width="72" height="72">
+    <img src="img/unerased-icon.png" alt="Unerased 앱 아이콘" width="56" height="56">
     <div>
       <h2>Unerased</h2>
       <p>사냥하고 장비를 모아 캐릭터를 키우는 2D 도트 RPG입니다.</p>
@@ -97,7 +100,7 @@
 
 <section class="game">
   <div class="head">
-    <img src="img/wstower-icon.png" alt="WSTower 앱 아이콘" width="72" height="72">
+    <img src="img/wstower-icon.png" alt="WSTower 앱 아이콘" width="56" height="56">
     <div>
       <h2>WSTower</h2>
       <p>태엽 병정을 보내 장난감 탑을 오르는 방치형 게임입니다.</p>
