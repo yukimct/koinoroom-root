@@ -5,11 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-         max-width: 48rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.7;
+         max-width: 72rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.7;
          color: #4A352B; background: #F6EEE0; word-break: keep-all; }
   a { color: #5F9B45; }
   .lang { float: right; margin-top: 0.4rem; }
-  .game { margin-top: 2.5rem; padding: 1.25rem; border-radius: 20px; background: #FFF9F0; }
+  .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.5rem; }
+  @media (max-width: 720px) { .games { grid-template-columns: minmax(0, 1fr); } }
+  .game { min-width: 0; padding: 1.25rem; border-radius: 20px; background: #FFF9F0; }
   .head { display: flex; align-items: center; gap: 1rem; }
   .head > div { min-width: 0; }
   .head img { width: 72px; height: 72px; border-radius: 22%; flex: none;
@@ -24,6 +26,7 @@
 <h1>koinoroom</h1>
 <p>모바일 게임을 만듭니다.</p>
 
+<div class="games">
 <section class="game">
   <div class="head">
     <img src="img/dogpuzzle-icon.png" alt="DogPuzzle 앱 아이콘" width="72" height="72">
@@ -37,6 +40,7 @@
     <li><a href="https://apps.apple.com/kr/app/dogpuzzle/id6799947895">App Store</a></li>
     <li><a href="https://play.google.com/store/apps/details?id=com.yeonguk.DogPuzzle">Google Play</a></li>
     <li><a href="https://privacy.koinoroom.com/">개인정보처리방침 · 데이터 삭제</a></li>
+    <li><a href="https://privacy.koinoroom.com/terms.html">이용약관</a></li>
   </ul>
 </section>
 
@@ -53,6 +57,7 @@
     <li><a href="https://apps.apple.com/kr/app/ringlash/id6830465687">App Store</a></li>
     <li><a href="https://play.google.com/store/apps/details?id=com.yukimct.reboundcore">Google Play</a></li>
     <li><a href="https://privacy.koinoroom.com/ringlash/">개인정보처리방침</a></li>
+    <li><a href="https://privacy.koinoroom.com/ringlash/terms.html">이용약관</a></li>
   </ul>
 </section>
 
@@ -64,6 +69,7 @@
       <p>승객을 체크인부터 탑승까지 보내 비행기를 채우는 공항 방치형 게임입니다.</p>
     </div>
   </div>
+  <img class="shot" src="img/stampede-search-ko.jpg" alt="Neon Stampede 화면" width="1600" height="1067" loading="lazy">
   <ul>
     <li>App Store는 준비 중입니다.</li>
     <li>Google Play는 준비 중입니다.</li>
@@ -80,6 +86,7 @@
       <p>사냥하고 장비를 모아 캐릭터를 키우는 2D 도트 RPG입니다.</p>
     </div>
   </div>
+  <img class="shot" src="img/unerased-search-ko.jpg" alt="Unerased 화면" width="1600" height="1067" loading="lazy">
   <ul>
     <li>App Store는 준비 중입니다.</li>
     <li>Google Play는 준비 중입니다.</li>
@@ -96,6 +103,7 @@
       <p>태엽 병정을 보내 장난감 탑을 오르는 방치형 게임입니다.</p>
     </div>
   </div>
+  <img class="shot" src="img/wstower-search-ko.jpg" alt="WSTower 화면" width="1600" height="1067" loading="lazy">
   <ul>
     <li>App Store는 준비 중입니다.</li>
     <li>Google Play는 준비 중입니다.</li>
@@ -103,6 +111,7 @@
     <li><a href="https://privacy.koinoroom.com/wstower/terms.html">이용약관</a></li>
   </ul>
 </section>
+</div>
 
 <p class="contact">문의 support@koinoroom.com</p>
 </html>

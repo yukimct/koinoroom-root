@@ -5,11 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-         max-width: 48rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.7;
+         max-width: 72rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.7;
          color: #4A352B; background: #F6EEE0; word-break: keep-all; }
   a { color: #5F9B45; }
   .lang { float: right; margin-top: 0.4rem; }
-  .game { margin-top: 2.5rem; padding: 1.25rem; border-radius: 20px; background: #FFF9F0; }
+  .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.5rem; }
+  @media (max-width: 720px) { .games { grid-template-columns: minmax(0, 1fr); } }
+  .game { min-width: 0; padding: 1.25rem; border-radius: 20px; background: #FFF9F0; }
   .head { display: flex; align-items: center; gap: 1rem; }
   .head > div { min-width: 0; }
   .head img { width: 72px; height: 72px; border-radius: 22%; flex: none;
@@ -24,6 +26,7 @@
 <h1>koinoroom</h1>
 <p>We make mobile games.</p>
 
+<div class="games">
 <section class="game">
   <div class="head">
     <img src="../img/dogpuzzle-icon.png" alt="DogPuzzle app icon" width="72" height="72">
@@ -37,6 +40,7 @@
     <li><a href="https://apps.apple.com/us/app/dogpuzzle/id6799947895">App Store</a></li>
     <li><a href="https://play.google.com/store/apps/details?id=com.yeonguk.DogPuzzle">Google Play</a></li>
     <li><a href="https://privacy.koinoroom.com/en/">Privacy Policy · Data Deletion</a></li>
+    <li><a href="https://privacy.koinoroom.com/en/terms.html">Terms of Service</a></li>
   </ul>
 </section>
 
@@ -53,6 +57,7 @@
     <li><a href="https://apps.apple.com/us/app/ringlash/id6830465687">App Store</a></li>
     <li><a href="https://play.google.com/store/apps/details?id=com.yukimct.reboundcore">Google Play</a></li>
     <li><a href="https://privacy.koinoroom.com/ringlash/en/">Privacy Policy</a></li>
+    <li><a href="https://privacy.koinoroom.com/ringlash/en/terms.html">Terms of Service</a></li>
   </ul>
 </section>
 
@@ -64,6 +69,7 @@
       <p>An idle airport game. Move passengers from check-in to boarding and fill the plane.</p>
     </div>
   </div>
+  <img class="shot" src="../img/stampede-search-en.jpg" alt="Neon Stampede screens" width="1600" height="1067" loading="lazy">
   <ul>
     <li>App Store coming soon.</li>
     <li>Google Play coming soon.</li>
@@ -80,6 +86,7 @@
       <p>A 2D pixel-art RPG. Hunt, gather equipment and raise your character.</p>
     </div>
   </div>
+  <img class="shot" src="../img/unerased-search-en.jpg" alt="Unerased screens" width="1600" height="1067" loading="lazy">
   <ul>
     <li>App Store coming soon.</li>
     <li>Google Play coming soon.</li>
@@ -96,6 +103,7 @@
       <p>An idle game where wind-up toy soldiers climb a toy tower.</p>
     </div>
   </div>
+  <img class="shot" src="../img/wstower-search-en.jpg" alt="WSTower screens" width="1600" height="1067" loading="lazy">
   <ul>
     <li>App Store coming soon.</li>
     <li>Google Play coming soon.</li>
@@ -103,6 +111,7 @@
     <li><a href="https://privacy.koinoroom.com/wstower/en/terms.html">Terms of Service</a></li>
   </ul>
 </section>
+</div>
 
 <p class="contact">Contact support@koinoroom.com</p>
 </html>
