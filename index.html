@@ -14,7 +14,10 @@
   @media (max-width: 1280px) { .games { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 900px) { .games { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 600px) { .games { grid-template-columns: minmax(0, 1fr); } }
-  .game { min-width: 0; padding: 1rem; border-radius: 20px; background: #FFF9F0; }
+  /* 카드 안의 머리, 그림, 링크를 같은 줄 카드끼리 맞춘다. 소개가 한 줄 길어도 그림이 내려가지 않는다. */
+  .game { min-width: 0; padding: 1rem; border-radius: 20px; background: #FFF9F0;
+          display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; align-content: start; }
+  .game > .head { align-self: start; }
   .head { display: flex; align-items: center; gap: 0.75rem; }
   .head > div { min-width: 0; }
   .head img { width: 56px; height: 56px; border-radius: 22%; flex: none;
@@ -42,7 +45,8 @@
   <ul>
     <li><a href="https://apps.apple.com/kr/app/dogpuzzle/id6799947895">App Store</a></li>
     <li><a href="https://play.google.com/store/apps/details?id=com.yeonguk.DogPuzzle">Google Play</a></li>
-    <li><a href="https://privacy.koinoroom.com/">개인정보처리방침 · 데이터 삭제</a></li>
+    <li><a href="https://privacy.koinoroom.com/">개인정보처리방침</a></li>
+    <li><a href="https://privacy.koinoroom.com/#delete">데이터 삭제</a></li>
     <li><a href="https://privacy.koinoroom.com/terms.html">이용약관</a></li>
   </ul>
 </section>
