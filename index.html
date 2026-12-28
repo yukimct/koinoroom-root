@@ -27,6 +27,10 @@
   .shot { display: block; width: 100%; height: auto; margin-top: 1rem; border-radius: 14px; }
   .game ul { margin: 1rem 0 0; padding-left: 1.25rem; font-size: 0.95rem; }
   .contact { margin-top: 2.5rem; }
+  /* 그림이 아직 없는 앱은 같은 비율의 빈 판에 「준비 중」을 적는다. */
+  .shot.soon { aspect-ratio: 1600 / 1067; display: flex; align-items: center; justify-content: center;
+               background: #EFE3D0; color: #8A7465; font-size: 0.95rem; }
+  .head .icon-soon { width: 56px; height: 56px; border-radius: 22%; flex: none; background: #EFE3D0; }
 </style>
 <a class="lang" href="en/">English</a>
 <h1>koinoroom</h1>
@@ -116,6 +120,23 @@
     <li>Google Play는 준비 중입니다.</li>
     <li><a href="https://privacy.koinoroom.com/wstower/">개인정보처리방침</a></li>
     <li><a href="https://privacy.koinoroom.com/wstower/terms.html">이용약관</a></li>
+  </ul>
+</section>
+
+<section class="game">
+  <div class="head">
+    <div class="icon-soon" role="img" aria-label="BallLash 앱 아이콘 준비 중"></div>
+    <div>
+      <h2>BallLash</h2>
+      <p>공을 튕겨 내려오는 네온 도형을 깨는 게임입니다.</p>
+    </div>
+  </div>
+  <div class="shot soon">이미지 준비 중</div>
+  <ul>
+    <li>App Store와 Google Play는 준비 중입니다.</li>
+    <li><a href="https://privacy.koinoroom.com/balllash/">개인정보처리방침</a></li>
+    <li><a href="https://privacy.koinoroom.com/balllash/terms.html">이용약관</a></li>
+    <li><a href="https://privacy.koinoroom.com/balllash/policy.html">운영정책</a></li>
   </ul>
 </section>
 </div>
